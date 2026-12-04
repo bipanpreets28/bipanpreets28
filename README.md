@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="Bipanpreet Singh — building thoughtful software" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:151C3B,50:314E78,100:62D5FA&height=190&section=header&text=Bipanpreet&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Student%20Developer%20%7C%20Full-Stack%20Projects%20%7C%20Applied%20AI&descAlignY=58&descSize=15" width="100%" alt="Animated blue wave header with Bipanpreet's profile focus" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=62D5FA&center=true&vCenter=true&width=760&height=48&lines=Student+Developer;Full-Stack+Projects;Applied+AI+%26+Computer+Vision;Learning+by+Building" alt="Student developer, full-stack projects, applied AI and computer vision" />
 
@@ -12,7 +12,6 @@
 <img src="https://img.shields.io/badge/Building-Useful%20Software-6d5dfc?style=for-the-badge" alt="Building useful software" />
 
 </div>
-
 ---
 
 ## 👋 About Me
@@ -21,7 +20,6 @@ I’m a student developer who likes learning through hands-on projects. I enjoy 
 
 - 🤟 Built **SignBridge**, a computer-vision-assisted sign language communication prototype.
 - 🔗 Built a **blockchain-based certificate verifier** as a college project.
-- 🧠 Practice problem solving in my **LeetCode solutions** repository.
 - 🌱 Exploring full-stack development, computer vision, and software fundamentals.
 
 > I learn best by building, improving, and sharing practical projects.
@@ -53,13 +51,6 @@ I’m a student developer who likes learning through hands-on projects. I enjoy 
         <li>React interface with a ledger timeline</li>
       </ul>
       <p><sub>Node.js · Express · React · SQLite · SHA-256</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🧩 <a href="https://github.com/bipanpreets28/LEETCODE-SOLUTIONS">LeetCode Solutions</a></h3>
-      <p>A growing collection of coding practice covering arrays, trees, sorting, binary search, stacks, and more.</p>
-      <p><sub>Java · Data Structures · Algorithms</sub></p>
     </td>
   </tr>
 </table>
@@ -121,7 +112,7 @@ I’m a student developer who likes learning through hands-on projects. I enjoy 
 |:---|:---|
 | Full-stack development | Building complete apps from interface to API |
 | Computer vision | Gesture recognition and practical AI features |
-| Problem solving | Data structures, algorithms, and coding challenges |
+| Software fundamentals | Writing clear, reliable code and learning by building |
 | Data | Relational and NoSQL databases |
 
 ---
@@ -166,5 +157,7 @@ I’m a student developer who likes learning through hands-on projects. I enjoy 
 <br/><br/>
 
 **Thanks for visiting — feel free to explore my projects!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:151C3B,50:314E78,100:62D5FA&height=110&section=footer" width="100%" alt="Animated blue wave footer" />
 
 </div>
