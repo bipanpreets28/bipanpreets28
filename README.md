@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:151C3B,50:314E78,100:62D5FA&height=190&section=header&text=Bipanpreet&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Student%20Developer%20%7C%20Full-Stack%20Projects%20%7C%20Applied%20AI&descAlignY=58&descSize=15" width="100%" alt="Animated blue wave header with Bipanpreet's profile focus" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3A0CA3,50:7209B7,100:F72585&height=190&section=header&text=Bipanpreet&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Student%20Developer%20%7C%20Full-Stack%20Projects%20%7C%20Applied%20AI&descAlignY=58&descSize=15" width="100%" alt="Animated blue wave header with Bipanpreet's profile focus" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=62D5FA&center=true&vCenter=true&width=760&height=48&lines=Student+Developer;Full-Stack+Projects;Applied+AI+%26+Computer+Vision;Learning+by+Building" alt="Student developer, full-stack projects, applied AI and computer vision" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=FF70A6&center=true&vCenter=true&width=760&height=48&lines=Student+Developer;Full-Stack+Projects;Applied+AI+%26+Computer+Vision;Learning+by+Building" alt="Student developer, full-stack projects, applied AI and computer vision" />
 
 **Student Developer · Full-Stack Projects · Applied AI & Computer Vision**
 
 <a href="https://github.com/bipanpreets28">
   <img src="https://img.shields.io/badge/GitHub-bipanpreets28-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
 </a>
-<img src="https://img.shields.io/badge/Building-Useful%20Software-6d5dfc?style=for-the-badge" alt="Building useful software" />
+<img src="https://img.shields.io/badge/Building-Useful%20Software-F72585?style=for-the-badge" alt="Building useful software" />
 
 </div>
 ---
@@ -104,28 +104,32 @@ I’m a student developer who likes learning through hands-on projects. I enjoy 
   </tr>
 </table>
 
+### Currently Exploring
+
+`TypeScript` · `REST APIs` · `Database Design` · `Applied AI` · `Accessible Interfaces`
+
 ---
 
-## 🎯 Areas I’m Exploring
+## 🎯 Current Focus
 
-| Area | What I’m interested in |
+| Area | My focus |
 |:---|:---|
-| Full-stack development | Building complete apps from interface to API |
-| Computer vision | Gesture recognition and practical AI features |
-| Software fundamentals | Writing clear, reliable code and learning by building |
-| Data | Relational and NoSQL databases |
+| Full-stack projects | Connecting interfaces, APIs, and data into useful applications |
+| Computer vision | Exploring gesture recognition with hand tracking |
+| Software foundations | Practicing through small projects and iterative improvements |
+| Data | Learning how relational and NoSQL databases fit different projects |
 
 ---
 
-## 📊 GitHub at a Glance
+## 📊 GitHub Statistics
 
 <div align="center">
 
 <a href="https://github.com/bipanpreets28">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bipanpreets28&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub profile statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bipanpreets28&show_icons=true&theme=radical&hide_border=true" alt="GitHub profile statistics" />
 </a>
 <a href="https://github.com/bipanpreets28">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bipanpreets28&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bipanpreets28&layout=compact&theme=radical&hide_border=true" alt="Most used programming languages" />
 </a>
 
 </div>
@@ -146,18 +150,18 @@ I’m a student developer who likes learning through hands-on projects. I enjoy 
 
 </div>
 
----
+## 🤝 Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/bipanpreets28">
-  <img src="https://img.shields.io/badge/Visit%20my-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub profile" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
 </a>
 
 <br/><br/>
 
-**Thanks for visiting — feel free to explore my projects!**
+**Open to learning, collaborating, and building useful software.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:151C3B,50:314E78,100:62D5FA&height=110&section=footer" width="100%" alt="Animated blue wave footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3A0CA3,50:7209B7,100:F72585&height=110&section=footer" width="100%" alt="Animated blue wave footer" />
 
 </div>
