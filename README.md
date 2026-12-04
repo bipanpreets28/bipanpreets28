@@ -1,44 +1,76 @@
-<p align="center">
-  <img src="assets/profile-banner.svg" alt="Bipanpreet Singh — building thoughtful software" width="100%" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/bipanpreets28"><img src="https://img.shields.io/badge/GitHub-bipanpreets28-161b22?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
-  <img src="https://img.shields.io/badge/Focus-Full--stack%20%26%20applied%20AI-6d5dfc?style=for-the-badge" alt="Focus: full-stack and applied AI" />
-</p>
+<img src="assets/profile-banner.svg" width="100%" alt="Bipanpreet Singh — building thoughtful software" />
 
-## Hey, I’m Bipanpreet 👋
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=62D5FA&center=true&vCenter=true&width=760&height=48&lines=Student+Developer;Full-Stack+Projects;Applied+AI+%26+Computer+Vision;Learning+by+Building" alt="Student developer, full-stack projects, applied AI and computer vision" />
 
-I’m a student developer who enjoys building practical projects and learning by shipping them. My work ranges from computer-vision-assisted sign language communication to full-stack tools for verifying academic certificates.
+**Student Developer · Full-Stack Projects · Applied AI & Computer Vision**
 
-- 🧩 Interested in **full-stack development, computer vision, and useful interfaces**
-- 🌱 Building with **Python, JavaScript, React, Flask, and Node.js**
-- 🤝 Open to learning, collaborating, and improving projects one iteration at a time
+<a href="https://github.com/bipanpreets28">
+  <img src="https://img.shields.io/badge/GitHub-bipanpreets28-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+</a>
+<img src="https://img.shields.io/badge/Building-Useful%20Software-6d5dfc?style=for-the-badge" alt="Building useful software" />
 
-## Featured projects
+</div>
+
+---
+
+## 👋 About Me
+
+I’m a student developer who likes learning through hands-on projects. I enjoy connecting the pieces of an application—from a clear interface to the backend logic and data behind it.
+
+- 🤟 Built **SignBridge**, a computer-vision-assisted sign language communication prototype.
+- 🔗 Built a **blockchain-based certificate verifier** as a college project.
+- 🧠 Practice problem solving in my **LeetCode solutions** repository.
+- 🌱 Exploring full-stack development, computer vision, and software fundamentals.
+
+> I learn best by building, improving, and sharing practical projects.
+
+---
+
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🤟 <a href="https://github.com/bipanpreets28/sign-bridge">SignBridge</a></h3>
-      <p>A two-way communication prototype that uses MediaPipe hand tracking to recognize gestures and connects sign, text, and speech. Includes a Flask API and a responsive web interface.</p>
+      <p>A two-way communication prototype connecting hand gestures, text, and speech.</p>
+      <ul>
+        <li>Real-time gesture recognition with MediaPipe hand tracking</li>
+        <li>Sign-to-text and speech, plus speech-to-text</li>
+        <li>English, Hindi, and Punjabi translation support</li>
+        <li>Flask API with a responsive web interface</li>
+      </ul>
       <p><sub>Python · Flask · MediaPipe · OpenCV · JavaScript</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔗 <a href="https://github.com/bipanpreets28/BlockChain-Based-certificate-verification-system">Academic Certificate Verification</a></h3>
-      <p>A full-stack college project for issuing and verifying certificates, with a SHA-256 hash-linked ledger, SQLite storage, and a React interface.</p>
+      <h3>🔗 <a href="https://github.com/bipanpreets28/BlockChain-Based-certificate-verification-system">Certificate Verification</a></h3>
+      <p>A full-stack college project for issuing and verifying academic certificates through a hash-linked ledger.</p>
+      <ul>
+        <li>Custom SHA-256 blockchain module</li>
+        <li>Certificate issue, verify, and ledger views</li>
+        <li>SQLite data storage and Express API</li>
+        <li>React interface with a ledger timeline</li>
+      </ul>
       <p><sub>Node.js · Express · React · SQLite · SHA-256</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🧩 <a href="https://github.com/bipanpreets28/LEETCODE-SOLUTIONS">LeetCode Solutions</a></h3>
+      <p>A growing collection of coding practice covering arrays, trees, sorting, binary search, stacks, and more.</p>
+      <p><sub>Java · Data Structures · Algorithms</sub></p>
     </td>
   </tr>
 </table>
 
-## 🧰 Tech stack
+---
 
-<p align="center"><sub>A growing toolkit for building across the stack</sub></p>
+## 🛠️ Tech Stack & Tools
 
 <table>
   <tr>
-    <td><strong>Languages</strong></td>
+    <td><strong>Programming</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -50,20 +82,20 @@ I’m a student developer who enjoys building practical projects and learning by
     </td>
   </tr>
   <tr>
-    <td><strong>Frontend</strong></td>
+    <td><strong>Web development</strong></td>
     <td>
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Backend & data</strong></td>
-    <td>
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
       <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
       <img src="https://img.shields.io/badge/Flask-222?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Databases</strong></td>
+    <td>
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
       <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
@@ -81,14 +113,58 @@ I’m a student developer who enjoys building practical projects and learning by
   </tr>
 </table>
 
-## Contribution trail
+---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bipanpreets28/bipanpreets28/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bipanpreets28/bipanpreets28/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated snake following my GitHub contribution graph" src="https://raw.githubusercontent.com/bipanpreets28/bipanpreets28/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
-</p>
+## 🎯 Areas I’m Exploring
 
-<p align="center"><sub>Thanks for stopping by — feel free to explore the projects above.</sub></p>
+| Area | What I’m interested in |
+|:---|:---|
+| Full-stack development | Building complete apps from interface to API |
+| Computer vision | Gesture recognition and practical AI features |
+| Problem solving | Data structures, algorithms, and coding challenges |
+| Data | Relational and NoSQL databases |
+
+---
+
+## 📊 GitHub at a Glance
+
+<div align="center">
+
+<a href="https://github.com/bipanpreets28">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bipanpreets28&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub profile statistics" />
+</a>
+<a href="https://github.com/bipanpreets28">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bipanpreets28&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+</a>
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<p><i>My contributions, brought to life.</i></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bipanpreets28/bipanpreets28/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bipanpreets28/bipanpreets28/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake following my GitHub contribution graph" src="https://raw.githubusercontent.com/bipanpreets28/bipanpreets28/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+<a href="https://github.com/bipanpreets28">
+  <img src="https://img.shields.io/badge/Visit%20my-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub profile" />
+</a>
+
+<br/><br/>
+
+**Thanks for visiting — feel free to explore my projects!**
+
+</div>
