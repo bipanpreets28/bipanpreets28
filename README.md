@@ -1,16 +1,58 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Bipanpreet Singh — building thoughtful software" width="100%" />
+</p>
 
-<!--
-**bipanpreets28/bipanpreets28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/bipanpreets28"><img src="https://img.shields.io/badge/GitHub-bipanpreets28-161b22?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
+  <img src="https://img.shields.io/badge/Focus-Full--stack%20%26%20applied%20AI-6d5dfc?style=for-the-badge" alt="Focus: full-stack and applied AI" />
+</p>
 
-Here are some ideas to get you started:
+## Hey, I’m Bipanpreet 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m a student developer who enjoys building practical projects and learning by shipping them. My work ranges from computer-vision-assisted sign language communication to full-stack tools for verifying academic certificates.
+
+- 🧩 Interested in **full-stack development, computer vision, and useful interfaces**
+- 🌱 Building with **Python, JavaScript, React, Flask, and Node.js**
+- 🤝 Open to learning, collaborating, and improving projects one iteration at a time
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤟 <a href="https://github.com/bipanpreets28/sign-bridge">SignBridge</a></h3>
+      <p>A two-way communication prototype that uses MediaPipe hand tracking to recognize gestures and connects sign, text, and speech. Includes a Flask API and a responsive web interface.</p>
+      <p><sub>Python · Flask · MediaPipe · OpenCV · JavaScript</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔗 <a href="https://github.com/bipanpreets28/BlockChain-Based-certificate-verification-system">Academic Certificate Verification</a></h3>
+      <p>A full-stack college project for issuing and verifying certificates, with a SHA-256 hash-linked ledger, SQLite storage, and a React interface.</p>
+      <p><sub>Node.js · Express · React · SQLite · SHA-256</sub></p>
+    </td>
+  </tr>
+</table>
+
+## Tools I’ve used
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Flask-222?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" alt="MediaPipe" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+</p>
+
+## Contribution trail
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bipanpreets28/bipanpreets28/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bipanpreets28/bipanpreets28/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated snake following my GitHub contribution graph" src="https://raw.githubusercontent.com/bipanpreets28/bipanpreets28/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center"><sub>Thanks for stopping by — feel free to explore the projects above.</sub></p>
